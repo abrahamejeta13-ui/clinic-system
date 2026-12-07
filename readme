@@ -1,0 +1,25 @@
+Build a simple, modern, frontend-only Clinic Management System website using clean HTML5, CSS3, and vanilla JavaScript (no backend, no database, use browser `localStorage` so data persists across refreshes).
+
+### Core Requirements
+1. **Simple & Focused Scope (Keep it lightweight, not bloated):**
+   - Single-page application with smooth tab/section switching (no page reloads).
+   - Clean medical color palette (soft white `#F8FAFC` background, crisp white cards, medical blue `#0284C7` primary accent, teal `#0D9488` secondary accent, and dark slate `#1E293B` text).
+   - Fully responsive layout (works cleanly on desktop and mobile).
+
+2. **Core Sections / Views:**
+   - **Dashboard Overview:** 4 compact summary cards showing Total Patients, Today's Appointments, Available Doctors, and Pending Visits (dynamically calculated from `localStorage`).
+   - **Appointments (Booking & List):**
+     - Simple booking form: Patient Name, Phone, Department (General Medicine, Dental, Pediatrics, Laboratory), Doctor, Date, Time, and Reason.
+     - Interactive appointments table with search/filter and status actions (`Mark Completed`, `Cancel`, `Delete`).
+   - **Patients Directory:**
+     - Add new patient modal/form (Full Name, Age, Gender, Phone, Blood Group, Notes).
+     - Searchable patient list with quick view and delete options.
+   - **Doctors Schedule:**
+     - Clean card grid of 4–6 sample doctors with specialty, availability days/hours, and an online/available status badge.
+
+3. **Technical & Code Structure:**
+   - Organize cleanly into three files: `index.html`, `style.css`, and `app.js`.
+   - Pre-populate with realistic sample data on first load if `localStorage` is empty, plus a "Reset Demo Data" button.
+   - Include clean toast notifications when bookings or patients are added/updated.
+   - Do not use heavy external frameworks—keep everything fast, readable, and easy to customize.
+   
